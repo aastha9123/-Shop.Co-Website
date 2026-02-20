@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Signup</title>
+</head>
+<style>
+    body {
+            margin: 0;
+            background: #f5f5f5;
+        }
+    
+      header {
+            background: #111;
+            color: #fff;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0%;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+ nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        nav select{
+            text-decoration: none;
+            background-color: #111;
+            color: #fff;
+            border: none;
+        }
+.login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sign{
+    border: 2px solid black;
+    margin-top: 90px;
+    height: 400px;
+    width: 380px;
+    line-height: 34px;
+    border-radius: 4px;
+}
+.sign > h4{
+    text-align: center;
+    font-size: 30px;
+}
+.sign >p{
+    font-size: 20px;
+    text-align: center;
+}
+.sign a{
+    text-decoration: none;
+    color: darkred;
+}
+.sign >label{
+    margin-left: 20px;
+}
+.sign > input{
+    margin-left: 40px;
+    height: 30px;
+    width: 260px;
+}
+.sign>button{
+    color: #cec8c8;
+    background-color: darkred;
+    width: 130px;
+    height: 45px;
+    margin-top: 30px;
+    margin-left: 128px;
+
+    
+}
+ footer{
+            background: #555;
+            height: 70px;
+            color: aliceblue;
+            text-align: center;
+            justify-content: center;
+            display: flex;
+            margin-top: 90px;
+        }
+</style>
+<body>
+    <header>
+    <h2>SHOP.CO</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop1.html">Shop</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Login/Signup</a>
+        <a href="contact.html">Customer Help</a>
+        <select>
+<option>My account</option>
+        </select>
+    </nav>
+</header>
+<div class="login">
+    
+    <form class="sign">
+        <p><h4><b> Login</b></h4></p>
+        <p>Don't have account?<a href="#">Create a new account</a></p>
+        <label>
+            Enter Username
+        </label><br>
+        <input type="text" placeholder="Enter Username"></input><br>
+        <label>
+            Enter Password
+        </label><br>
+        <input type="password" placeholder="Enter Password" required></input><br>
+
+        <button class="but">
+            Login
+        </button>
+        </form>
+        </div>
+
+  <footer>
+    <p>
+        @ Aastha2026| Copyright: MDEcommerce.com
+    </p>
+</footer>
+</body>
+</html>
